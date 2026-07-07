@@ -47,9 +47,12 @@ npm run test:firefox
 
 ## Test Sites
 **SauceDemo** - E-commerce demo (https://www.saucedemo.com)
+
 Username: standard_user
 Password: secret_sauce
+
 **TodoMVC** - Todo application (https://demo.playwright.dev/todomvc)
+
 **The Internet** - Various test scenarios (https://the-internet.herokuapp.com)
 ## Project Structure
 
